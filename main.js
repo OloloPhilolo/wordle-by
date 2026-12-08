@@ -2336,7 +2336,7 @@ this.wordle = this.wordle || {}, this.wordle.bundle = function(exports) {
 		if (self.gameApp.gameStatus === statusInProgress) {
 			wordOfTheDayContainer.innerText = "Cёння вы яшчэ не разгадалі загадку!";
 		} else {
-			wordOfTheDayContainer.innerHTML = 'Вы можаце даведацца больш пра сённяшняе слова, калі зазірнеце <a href="https://verbum.by/?q=' + self.gameApp.solution + '"  target="blank" title="verbum.by">ў слоўнік</a>.';
+			wordOfTheDayContainer.innerHTML = 'Вы можаце даведацца больш пра сённяшняе слова, калі зазірняце <a href="https://verbum.by/?q=' + self.gameApp.solution + '"  target="blank" title="verbum.by">ў слоўнік</a>.';
 		}
 	    wordOfTheDay.appendChild(wordOfTheDayContainer);
         var total = Math.max.apply(Math, toArray(Object.values(this.stats.guesses)));
